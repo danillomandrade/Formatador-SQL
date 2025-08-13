@@ -1,0 +1,13 @@
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\bin\Debug\FormatadorSQLPro.exe.config
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\bin\Debug\FormatadorSQLPro.exe
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\bin\Debug\FormatadorSQLPro.pdb
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\bin\Debug\PoorMansTSqlFormatterLib35.dll
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.csproj.AssemblyReference.cache
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.FormatadorSqlPro.resources
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.Properties.Resources.resources
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.csproj.GenerateResource.cache
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.csproj.CoreCompileInputs.cache
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\Formatad.8651AB91.Up2Date
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.exe
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.pdb
+D:\Projetos\FormatadorSQLPro\FormatadorSQLPro\obj\Debug\FormatadorSQLPro.exe.config
